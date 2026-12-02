@@ -1,0 +1,25 @@
+{
+  "name": "dotnet-interview-prep",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Interview preparation web app for .NET / .NET Core / Azure / SQL roles",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "stats": "node scripts/content-stats.mjs"
+  },
+  "dependencies": {
+    "highlight.js": "^11.10.0",
+    "marked": "^14.1.3",
+    "marked-highlight": "^2.1.4",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.3",
+    "vite": "^5.4.10",
+    "vite-plugin-pwa": "^1.3.0"
+  }
+}
